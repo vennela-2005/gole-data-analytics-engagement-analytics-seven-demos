@@ -1,0 +1,21 @@
+timestamp,user_id,event_name,demo_page,device,source
+20-12-2026 10:01,user_001,logistics_page_view,Logistics,Desktop,Demo Link
+20-12-2026 10:02,user_001,logistics_cta_click,Logistics,Desktop,Demo Link
+20-12-2026 10:05,user_002,speedometer_page_view,Speedometer,Mobile,WhatsApp
+20-12-2026 10:06,user_002,speedometer_toggle_change,Speedometer,Mobile,WhatsApp
+20-12-2026 10:10,user_003,window_ac_page_view,Window AC,Desktop,Demo Link
+20-12-2026 10:12,user_003,window_ac_fan_interaction,Window AC,Desktop,Demo Link
+20-12-2026 10:15,user_004,gole_time_page_view,Gole Time,Mobile,WhatsApp
+20-12-2026 10:16,user_004,gole_time_time_change,Gole Time,Mobile,WhatsApp
+20-12-2026 10:20,user_005,analog_clock_page_view,Analog Clock,Desktop,Demo Link
+20-12-2026 10:21,user_005,analog_clock_time_change,Analog Clock,Desktop,Demo Link
+20-12-2026 10:25,user_006,shopping_page_view,Shopping,Mobile,Instagram
+20-12-2026 10:26,user_006,shopping_add_to_cart,Shopping,Mobile,Instagram
+20-12-2026 10:30,user_007,stock_dashboard_page_view,Stock Dashboard,Desktop,Demo Link
+20-12-2026 10:31,user_007,stock_filter_change,Stock Dashboard,Desktop,Demo Link
+21-12-2026 11:01,user_008,logistics_page_view,Logistics,Mobile,WhatsApp
+21-12-2026 11:05,user_009,speedometer_page_view,Speedometer,Desktop,Demo Link
+21-12-2026 11:10,user_010,shopping_page_view,Shopping,Mobile,WhatsApp
+21-12-2026 11:12,user_010,shopping_add_to_cart,Shopping,Mobile,WhatsApp
+21-12-2026 11:15,user_011,window_ac_page_view,Window AC,Mobile,Instagram
+21-12-2026 11:20,user_012,gole_time_page_view,Gole Time,Desktop,Demo Link
